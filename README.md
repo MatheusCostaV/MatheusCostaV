@@ -13,13 +13,9 @@
 
 Sou graduando em Ciência e Tecnologia na UFMA e tenho experiência em desenvolvimento de software e automação de processos. Uso **Python** para automatizar rotinas e **TypeScript com NestJS** para construir APIs e integrar sistemas.
 
-Já trabalhei com processamento em filas, tarefas agendadas e bancos de dados relacionais. Na graduação, estudo algoritmos e estruturas de dados em **C** e aplico padrões de projeto em **Java**.
-
-Também tenho experiência com **Unity** e **C#**.
-
 ## Em foco
 
-Atuo na Digisystem (EQT LAB) com automação de processos e RPA, desenvolvendo rotinas em Python e APIs em NestJS.
+Atuo na Digisystem, para o Grupo Equatorial Energia (EQT LAB) com automação de processos e RPA, desenvolvendo rotinas em Python e APIs em NestJS.
 Estou aprofundando meus conhecimentos em desenvolvimento backend e arquitetura de software.
 
 ## Linguagens e ferramentas
